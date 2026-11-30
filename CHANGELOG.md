@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.1
+
+- Prevented the vacuum prop from clipping into walls and appearing on elevated wall geometry.
+- The prop now pulls back toward its holder when its normal position is obstructed.
+- Floor placement now ignores steep surfaces and implausible height changes.
+
 ## 2.0.0
 
 - Added the new `vacuumprop` MER model. It appears while the flashlight vacuum is held and follows the player like they are pushing it.
