@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.0.0
+
+- Added the new `vacuumprop` MER model. It appears while the flashlight vacuum is held and follows the player like they are pushing it.
+- The prop automatically sits on the floor, disappears when put away, and does not collide with players.
+- The schematic name, position, rotation, and scale can all be changed in the config.
+- Any MER schematic can be used as the vacuum prop, so server owners can make and install their own model easily.
+- A second included vacuum prop choice is planned for a future update.
+
 ## 1.1.1
 
 - Removed the PowerShell build script.

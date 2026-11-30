@@ -1,9 +1,14 @@
-N-VACUUM 1.1.1 - INSTALL
+N-VACUUM 2.0.0 - INSTALL
 
-1. Copy N-Vacuum.dll into:
+1. Install EXILED and Project MER.
+
+2. Copy N-Vacuum.dll into:
    Windows: %AppData%\EXILED\Plugins
    Linux:   ~/.config/EXILED/Plugins
 
-2. Restart the SCP:SL server.
+3. Copy the vacuumprop schematic folder into Project MER's Schematics folder:
+   Windows: %AppData%\SCP Secret Laboratory\LabAPI\configs\ProjectMER\Schematics
 
-EXILED creates the plugin config automatically. The DLL is the only required file.
+4. Restart the SCP:SL server.
+
+EXILED creates the plugin config automatically.

@@ -3,3 +3,10 @@ debug: false
 suction_radius: 6
 capacity: 24
 cooldown_seconds: 1.25
+use_schematic_model: true
+schematic_name: vacuumprop
+model_forward_offset: 1.1
+model_side_offset: -0.23
+model_height_offset: 0
+model_yaw_offset: 0
+model_scale: 1
