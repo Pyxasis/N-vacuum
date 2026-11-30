@@ -14,8 +14,8 @@ using UnityEngine;
 [assembly: AssemblyDescription("A vacuum tool for SCP:SL roleplay janitors")]
 [assembly: AssemblyCompany("Pyxasis")]
 [assembly: AssemblyProduct("N-Vacuum")]
-[assembly: AssemblyVersion("1.1.0.0")]
-[assembly: AssemblyFileVersion("1.1.0.0")]
+[assembly: AssemblyVersion("1.1.1.0")]
+[assembly: AssemblyFileVersion("1.1.1.0")]
 
 namespace JanitorVacuum
 {
@@ -48,7 +48,7 @@ namespace JanitorVacuum
 
         public override string Name { get { return "N-Vacuum"; } }
         public override string Author { get { return "Pyxasis"; } }
-        public override Version Version { get { return new Version(1, 1, 0); } }
+        public override Version Version { get { return new Version(1, 1, 1); } }
 
         public override void OnEnabled()
         {
