@@ -1,6 +1,0 @@
-*.dll
-*.pdb
-bin/
-obj/
-.vs/
-*.user

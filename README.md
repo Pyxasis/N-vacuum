@@ -11,6 +11,8 @@ The vacuum looks like a flashlight. Toggle it to pick up the nearest item from t
 3. Put it in `%AppData%\EXILED\Plugins`.
 4. Restart the server.
 
+EXILED creates the configuration automatically under `%AppData%\EXILED\Configs\Plugins\n_vacuum`.
+
 ## Commands
 
 - `vacuum give <player id>` — gives a vacuum from Remote Admin. Requires `GivingItems`.

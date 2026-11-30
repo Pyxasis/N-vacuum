@@ -1,0 +1,9 @@
+N-VACUUM 1.1.1 - INSTALL
+
+1. Copy N-Vacuum.dll into:
+   Windows: %AppData%\EXILED\Plugins
+   Linux:   ~/.config/EXILED/Plugins
+
+2. Restart the SCP:SL server.
+
+EXILED creates the plugin config automatically. The DLL is the only required file.
