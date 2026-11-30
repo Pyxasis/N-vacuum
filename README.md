@@ -4,6 +4,10 @@ A small EXILED plugin for janitor RP.
 
 The vacuum uses a flashlight as its inventory item and displays a Project MER schematic in front of the player while held. Toggle the flashlight to pick up the nearest item from the floor. It takes one item per use and holds up to 24.
 
+## In-game example
+
+![N-Vacuum MER prop being used in-game](assets/vacuumprop-in-game.jpg)
+
 Version 2.0 includes the new `vacuumprop` model. It follows the holder like a push vacuum, stays against the floor, and has no player collision.
 
 A future update will include two vacuum prop choices. You can already replace the included prop with any MER schematic by changing one config value.
